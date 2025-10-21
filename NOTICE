@@ -1,0 +1,23 @@
+NOTICE - Third Party Components
+================================
+
+Tezos Test Suite Files
+
+The test files (*.tzt and *.tc.tzt files) in this repository are derived from
+the Tezos project:
+
+    Source: https://gitlab.com/tezos/tezos/-/tree/master
+    License: MIT License (see LICENSES/MIT.txt)
+    Copyright: Copyright (c) 2018-2024 Dynamic Ledger Solutions, Inc. <contact@tezos.com>
+               Copyright (c) 2018-2024 Nomadic Labs <contact@nomadic-labs.com>
+               Copyright (c) Tezos Contributors
+
+These files include:
+- All *.tzt files
+- All *.tc.tzt files
+- Files in the legacy/ directory
+- Files in the macro_pack/ directory
+
+The MIT License requires that the above copyright notice and permission notice
+be included in all copies or substantial portions of the Software.
+
